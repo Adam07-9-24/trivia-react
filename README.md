@@ -4,7 +4,8 @@ Aplicación web desarrollada con React que consume preguntas desde la API públi
 
 ## Descripción
 
-Trivia React es una pequeña aplicación tipo trivia que muestra preguntas, categorías, dificultad, tipo de pregunta y opciones de respuesta.  
+Trivia React es una pequeña aplicación tipo trivia que muestra preguntas, categorías, dificultad, tipo de pregunta y opciones de respuesta.
+
 El proyecto consume datos desde la API pública:
 
 https://opentdb.com/api.php?amount=10
@@ -22,6 +23,7 @@ La aplicación incluye navegación entre rutas, consumo de API con Axios, estilo
 - Shadcn
 - Sonner
 - localStorage
+- GitHub Pages
 
 ## Rutas del proyecto
 
@@ -33,7 +35,7 @@ La aplicación incluye navegación entre rutas, consumo de API con Axios, estilo
 Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/Adam07-9-24/trivia-react.git
 
 Entrar al proyecto:
 
@@ -49,14 +51,14 @@ npm run dev
 
 Abrir en el navegador:
 
-http://localhost:5173/
+http://localhost:5173/trivia-react/
 Build de producción
 npm run build
 Deploy
 
 Enlace del deploy:
 
-PENDIENTE
+https://adam07-9-24.github.io/trivia-react/
 Video demostrativo
 
 Enlace del video:
