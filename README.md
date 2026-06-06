@@ -1,73 +1,68 @@
-# React + TypeScript + Vite
+# Trivia React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React que consume preguntas desde la API pública Open Trivia DB.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Trivia React es una pequeña aplicación tipo trivia que muestra preguntas, categorías, dificultad, tipo de pregunta y opciones de respuesta.  
+El proyecto consume datos desde la API pública:
 
-## React Compiler
+https://opentdb.com/api.php?amount=10
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+La aplicación incluye navegación entre rutas, consumo de API con Axios, estilos con Shadcn, loaders, notificaciones y favoritos guardados en localStorage.
 
-## Expanding the ESLint configuration
+## Tecnologías usadas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- Vite
+- TypeScript
+- React Router
+- Axios
+- Tailwind CSS
+- Shadcn
+- Sonner
+- localStorage
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Rutas del proyecto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- `/` : Página principal con hero, descripción del proyecto y listado de preguntas.
+- `/entities` : Listado completo de preguntas mostrando propiedades como categoría, dificultad, tipo, pregunta y respuestas.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Instalación y ejecución
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Clonar el repositorio:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+git clone URL_DEL_REPOSITORIO
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Entrar al proyecto:
+
+cd trivia-react
+
+Instalar dependencias:
+
+npm install
+
+Ejecutar el servidor de desarrollo:
+
+npm run dev
+
+Abrir en el navegador:
+
+http://localhost:5173/
+Build de producción
+npm run build
+Deploy
+
+Enlace del deploy:
+
+PENDIENTE
+Video demostrativo
+
+Enlace del video:
+
+PENDIENTE
+Autor
+
+Yefry Calderon
 ```
