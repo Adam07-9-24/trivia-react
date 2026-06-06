@@ -1,4 +1,5 @@
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+import { Toaster } from "sonner";
 import HomePage from "@/pages/HomePage";
 import EntitiesPage from "@/pages/EntitiesPage";
 import { Button } from "@/components/ui/button";
@@ -28,6 +29,8 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/entities" element={<EntitiesPage />} />
       </Routes>
+
+      <Toaster position="top-right" richColors />
     </BrowserRouter>
   );
 }
