@@ -61,9 +61,8 @@ Enlace del deploy:
 https://adam07-9-24.github.io/trivia-react/
 Video demostrativo
 
-Enlace del video:
+Enlace del video: https://youtu.be/q_tl8bFF5Mg
 
-PENDIENTE
 Autor
 
 Yefry Calderon
